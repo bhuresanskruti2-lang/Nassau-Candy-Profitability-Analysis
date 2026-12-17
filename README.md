@@ -87,11 +87,11 @@ This project demonstrates how data analytics can support profitability evaluatio
 
 ## Power BI Dashboard Screenshots
 
- ![Overview](./dashboard_screenshots/Screenshot%20%284%29.png)
- ![Product Profitability](./dashboard_screenshots/Screenshot%20%285%29.png)
+ ![Overview](./dashboard_screeshots/Screenshot%20%284%29.png)
+ ![Product Profitability](./dashboard_screeshots/Screenshot%20%285%29.png)
 
-![Profit Concentration](./dashboard_screenshots/Screenshot%20%286%29.png)
+![Profit Concentration](./dashboard_screeshots/Screenshot%20%286%29.png)
 
-![Cost Diagnostics](./dashboard_screenshots/Screenshot%20%287%29.png)
+![Cost Diagnostics](./dashboard_screeshots/Screenshot%20%287%29.png)
 
-![Division Performance](./dashboard_screenshots/Screenshot%20%288%29.png)
+![Division Performance](./dashboard_screeshots/Screenshot%20%288%29.png)
