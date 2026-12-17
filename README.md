@@ -84,3 +84,20 @@ Unified Mentor
 
 Conclusion
 This project demonstrates how data analytics can support profitability evaluation, cost management, product performance monitoring, and informed business decision-making.
+
+## Power BI Dashboard Screenshots
+
+### Page 1 – Overview
+![Overview](dashboard_screenshots/Screenshot%20(4).png)
+
+### Page 2 – Product Profitability & Revenue Pareto
+![Product Profitability](dashboard_screenshots/Screenshot%20(5).png)
+
+### Page 3 – Profit Concentration & Pareto
+![Profit Concentration](dashboard_screenshots/Screenshot%20(6).png)
+
+### Page 4 – Cost vs Margin Diagnostics
+![Cost Diagnostics](dashboard_screenshots/Screenshot%20(7).png)
+
+### Page 5 – Division Performance
+![Division Performance](dashboard_screenshots/Screenshot%20(8).png)
