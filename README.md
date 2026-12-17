@@ -87,17 +87,12 @@ This project demonstrates how data analytics can support profitability evaluatio
 
 ## Power BI Dashboard Screenshots
 
-### Page 1 – Overview
-![Overview](dashboard_screenshots/Screenshot%20(4).png)
+![Overview](dashboard_screenshots/Screenshot%20%284%29.png)
 
-### Page 2 – Product Profitability & Revenue Pareto
-![Product Profitability](dashboard_screenshots/Screenshot%20(5).png)
+![Product Profitability](dashboard_screenshots/Screenshot%20%285%29.png)
 
-### Page 3 – Profit Concentration & Pareto
-![Profit Concentration](dashboard_screenshots/Screenshot%20(6).png)
+![Profit Concentration](dashboard_screenshots/Screenshot%20%286%29.png)
 
-### Page 4 – Cost vs Margin Diagnostics
-![Cost Diagnostics](dashboard_screenshots/Screenshot%20(7).png)
+![Cost Diagnostics](dashboard_screenshots/Screenshot%20%287%29.png)
 
-### Page 5 – Division Performance
-![Division Performance](dashboard_screenshots/Screenshot%20(8).png)
+![Division Performance](dashboard_screenshots/Screenshot%20%288%29.png)
